@@ -63,6 +63,9 @@ ohos_source_set("patch_gen_libmtdev-third-mmi") {
 
 ohos_shared_library("libmtdev-third-mmi") {
   sources = []
+
+  version_script = "libmtdev-third-mmi.map"
+
   branch_protector_ret = "pac_ret"
   sanitize = {
     cfi = true
